@@ -1,1 +1,4 @@
-Welcome to the ePaperFontCreator wiki!
+Разделы:
+- [Куда чего как?](https://github.com/qwinmen/ePaperFontCreator/wiki/Куда-чего-как%3F)
+- [Схема подключения](https://github.com/qwinmen/ePaperFontCreator/wiki/Схема-подключения)
+-
